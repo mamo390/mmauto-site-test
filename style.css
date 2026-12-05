@@ -177,3 +177,5 @@ body.th-blue{--ac:#2563EB;--ac2:#60A5FA;--acT:#fff;--acS:#2563EB26}
 .alerts{max-width:1100px;margin:2rem auto;padding:0 1rem}.alerts article{background:#FFF9EA;border:1px solid #F0D58A;border-radius:12px;padding:.9rem 1rem;margin:.6rem 0}.alerts p{margin:0 0 .4rem}.alerts a{font-weight:600}
 .vinr{margin:.5rem 0 0;background:#FFF4D6;border:1px solid #F0D58A;border-radius:10px;padding:.6rem .8rem;font-size:.9rem;color:#5A3B00}
 .areas .ag a{direction:ltr}.areas .nh{margin:14px 0 8px;font-weight:700;color:#FDBA74;opacity:1}.areas .nb a{border-style:dashed}
+
+.wab{display:block;text-align:center;font-size:12px;padding:6px 10px;color:#34D399;text-decoration:none;border-top:1px solid #ffffff1a}.wab:hover{text-decoration:underline}
