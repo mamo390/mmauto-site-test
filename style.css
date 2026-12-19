@@ -179,3 +179,7 @@ body.th-blue{--ac:#2563EB;--ac2:#60A5FA;--acT:#fff;--acS:#2563EB26}
 .areas .ag a{direction:ltr}.areas .nh{margin:14px 0 8px;font-weight:700;color:#FDBA74;opacity:1}.areas .nb a{border-style:dashed}
 
 .wab{display:block;text-align:center;font-size:12px;padding:6px 10px;color:#34D399;text-decoration:none;border-top:1px solid #ffffff1a}.wab:hover{text-decoration:underline}
+.svcl{max-width:1000px;margin:20px auto;background:linear-gradient(135deg,#0B1F3A,#163a66);color:#fff;border-radius:16px;padding:18px}
+.svcl h2{margin:0 0 10px}
+.svcl .ag a::before{background:#FF7A1A}
+.svcl .ag a:hover{background:#FF7A1A;border-color:#FF7A1A;color:#0B1F3A}
