@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /preview.html
+Disallow: /review/
+
+Sitemap: https://mmautocenter.ca/sitemap.xml

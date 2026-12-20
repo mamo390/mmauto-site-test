@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://mmautocenter.ca/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/en/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/en/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/privacy-policy/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/ar/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/privacy-policy/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/terms/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/ar/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/terms/"/>
+  </url>
+</urlset>
