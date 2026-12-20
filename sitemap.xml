@@ -10,20 +10,74 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/en/"/>
   </url>
+  <url><loc>https://mmautocenter.ca/winter-tires/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/winter-tires/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/winter-tires/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/winter-tires/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/ar/winter-tires/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/winter-tires/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/winter-tires/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/winter-tires/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/mobile-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/mobile-service/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/mobile-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/mobile-service/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/ar/mobile-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/mobile-service/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/mobile-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/mobile-service/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/auto-repair/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/auto-repair/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/auto-repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/auto-repair/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/ar/auto-repair/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/auto-repair/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/auto-repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/auto-repair/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/auto-parts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/auto-parts/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/auto-parts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/auto-parts/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/ar/auto-parts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/auto-parts/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/auto-parts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/auto-parts/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/pre-purchase-inspection/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/pre-purchase-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/pre-purchase-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/pre-purchase-inspection/"/>
+  </url>
+  <url><loc>https://mmautocenter.ca/ar/pre-purchase-inspection/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/pre-purchase-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/pre-purchase-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/pre-purchase-inspection/"/>
+  </url>
   <url><loc>https://mmautocenter.ca/privacy-policy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/privacy-policy/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/privacy-policy/"/>
   </url>
   <url><loc>https://mmautocenter.ca/ar/privacy-policy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/privacy-policy/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/privacy-policy/"/>
   </url>
   <url><loc>https://mmautocenter.ca/terms/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/terms/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/terms/"/>
   </url>
   <url><loc>https://mmautocenter.ca/ar/terms/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mmautocenter.ca/terms/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mmautocenter.ca/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mmautocenter.ca/terms/"/>
   </url>
 </urlset>
