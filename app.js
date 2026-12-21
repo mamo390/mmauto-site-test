@@ -1,4 +1,7 @@
+var MMC=(function(){try{return JSON.parse(document.getElementById("mmcfg").textContent)}catch(e){return null}})();
+var HELLO=MMC&&MMC.HELLO,T=MMC&&MMC.T,LANG=MMC&&MMC.LANG,HRS=MMC&&MMC.HRS,TZ=MMC&&MMC.TZ,BOOK=MMC&&MMC.BOOK,INTAKE=(MMC&&MMC.INTAKE)||"";
 (function(){
+if(!MMC)return;
 var SB="https://wzfdeihefnobnnoafajd.supabase.co",KEY="sb_publishable_FkP47Keqd7iduzuGVwms5g_QHXTZkI_";
 var ARI=BOOK;
 var ADDR=encodeURIComponent("1765 Shawson Dr Unit 14, Mississauga, ON L4W 1N8");var MAP="https://www.google.com/maps/search/?api=1&query="+ADDR;var DIR="https://www.google.com/maps/dir/?api=1&destination="+ADDR;
@@ -24,6 +27,7 @@ function mem(){try{return JSON.parse(localStorage.getItem('mm')||'{}')}catch(e){
 function setMem(o){try{localStorage.setItem('mm',JSON.stringify(o))}catch(e){}}
 function vid(){var m=mem();if(!m.vid){m.vid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():"00000000-0000-4000-8000-"+Date.now().toString(16).padStart(12,"0").slice(-12);setMem(m)}return m.vid}
 var DNT=(navigator.doNotTrack==="1"||window.doNotTrack==="1");
+window.mmTrack=function(){try{track.apply(null,arguments)}catch(e){}};
 function track(ev,flow,step,detail){
  if(!PROD||DNT)return;
  var slug=function(x){return x&&/^[a-z0-9_]{1,40}$/.test(x)?x:null};
@@ -147,5 +151,5 @@ try{document.querySelectorAll('.lang').forEach(function(a){a.addEventListener('c
 (function(){try{var c=document.getElementById('chat');new MutationObserver(function(){document.body.classList.toggle('chat-open',!c.hidden)}).observe(c,{attributes:true,attributeFilter:['hidden']});var s=c.querySelector('.ch small');if(s&&!openNow()){s.className='off';s.lastChild.textContent=LANG==='ar'?'خارج ساعات العمل - اترك رسالتك':'Away - leave a message'}if(/[?&]theme=blue/.test(location.search))document.body.classList.add('th-blue')}catch(e){}})();
 })();
 ;(function(){var t=document.querySelector('.tl');if(!t)return;if(!('IntersectionObserver' in window)){t.classList.add('on');return}var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){t.classList.add('on');o.disconnect()}})},{threshold:.35});o.observe(t)})();
-(function(){var b=document.getElementById('albar');if(!b)return;var t=new Date().toISOString().slice(0,10);document.querySelectorAll('[data-exp]').forEach(function(e){if(e.dataset.exp<t)e.remove()});b=document.getElementById('albar');if(!b)return;var k='alx_'+b.dataset.id;try{if(localStorage.getItem(k)){b.remove();return}}catch(e){}b.querySelector('button').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}b.remove();track('alert_close',b.dataset.id)};})();
-document.querySelectorAll('.areas a[data-area]').forEach(function(a){a.addEventListener('click',function(){track('area_click',a.closest('.nb')?'nearby':'mississauga',null,a.dataset.area)})});
+(function(){var b=document.getElementById('albar');if(!b)return;var t=new Date().toISOString().slice(0,10);document.querySelectorAll('[data-exp]').forEach(function(e){if(e.dataset.exp<t)e.remove()});b=document.getElementById('albar');if(!b)return;var k='alx_'+b.dataset.id;try{if(localStorage.getItem(k)){b.remove();return}}catch(e){}b.querySelector('button').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}b.remove();(window.mmTrack||function(){})('alert_close',b.dataset.id)};})();
+document.querySelectorAll('.areas a[data-area]').forEach(function(a){a.addEventListener('click',function(){(window.mmTrack||function(){})('area_click',a.closest('.nb')?'nearby':'mississauga',null,a.dataset.area)})});

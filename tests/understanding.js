@@ -11,7 +11,10 @@ const ok = (m) => console.log('  ✅ ' + m);
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function load(lang) {
-  const html = fs.readFileSync(path.join(__dirname, '..', lang, 'index.html'), 'utf8');
+  let html = fs.readFileSync(path.join(__dirname, '..', lang, 'index.html'), 'utf8');
+  // the page loads /app.js from the server; inline it here so jsdom runs it
+  const appJs = fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8');
+  html = html.replace(/<script src="\/app\.js[^"]*" defer><\/script>/, () => '<script>' + appJs + '</script>');
   const dom = new JSDOM(html, {
     url: 'https://test.local/' + lang + '/',
     runScripts: 'dangerously',
