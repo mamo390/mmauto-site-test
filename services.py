@@ -225,7 +225,7 @@ ORDER = list(PAGES)
 
 UI = {"en": {"home": "Home", "other": "العربية", "lang": "en", "dir": "ltr", "book": "Book online", "wa": "WhatsApp us", "call": "Call (647) 448-0876",
              "more": "Our services", "hours": "Hours", "addr": "Address", "faq": "Common questions", "wamsg": "Hi M&M Auto Center, I have a question about: "},
-      "ar": {"home": "الرئيسية", "other": "English", "lang": "ar", "dir": "rtl", "book": "احجز أونلاين", "wa": "راسلنا واتساب", "call": "اتصل (647) 448-0876",
+      "ar": {"home": "الرئيسية", "other": "English", "lang": "ar", "dir": "rtl", "book": "احجز أونلاين", "wa": "راسلنا واتساب", "call": "اتصل \u2066(647) 448-0876\u2069",
              "more": "خدماتنا", "hours": "المواعيد", "addr": "العنوان", "faq": "أسئلة شائعة", "wamsg": "مرحبًا M&M Auto Center، عندي سؤال عن: "}}
 
 def link(lang, slug): return f"/{slug}/" if lang == "en" else f"/ar/{slug}/"
